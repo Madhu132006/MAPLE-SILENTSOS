@@ -1,0 +1,40 @@
+[
+  {
+    "location": "Campus",
+    "time": "18/12/2025, 13:04:09",
+    "status": "SOS RECEIVED"
+  },
+  {
+    "location": "Campus",
+    "time": "18/12/2025, 13:05:49",
+    "status": "SOS RECEIVED"
+  },
+  {
+    "location": "Campus",
+    "time": "18/12/2025, 13:08:07",
+    "status": "SOS RECEIVED"
+  },
+  {
+    "location": "Test",
+    "time": "Now",
+    "status": "SOS RECEIVED"
+  },
+  {
+    "location": "Campus",
+    "time": "18/12/2025, 14:28:09",
+    "status": "SOS RECEIVED"
+  },
+  {
+    "location": "Campus",
+    "time": "18/12/2025, 14:59:20",
+    "status": "SOS RECEIVED"
+  },
+  {
+    "location": "Live Location",
+    "latitude": 17.7803768,
+    "longitude": 83.3761612,
+    "contacts": [],
+    "time": "18/12/2025, 15:58:34",
+    "status": "SOS RECEIVED"
+  }
+]

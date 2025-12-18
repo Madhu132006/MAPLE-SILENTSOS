@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SilentSOS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app">
+    <h1>SilentSOS</h1>
+    <p class="tagline">One Tap Emergency Alert</p>
+
+    <div class="status" id="status">SAFE</div>
+
+    <!-- 🔹 Emergency Contacts -->
+    <div class="contacts">
+      <h3>🚨 Emergency Contacts</h3>
+
+      <label class="contact-option">
+        <input type="checkbox" value="Police">
+        <span>👮 Police</span>
+      </label>
+
+      <label class="contact-option">
+        <input type="checkbox" value="Parent">
+        <span>👨‍👩‍👧 Parent</span>
+      </label>
+
+      <label class="contact-option">
+        <input type="checkbox" value="Friend">
+        <span>🤝 Friend</span>
+      </label>
+    </div>
+
+    <!-- 🔴 SOS Button -->
+    <button id="sosBtn">HOLD FOR SOS</button>
+    <p class="hint">Hold for 3 seconds</p>
+
+    <!-- 🎥 Camera Preview -->
+    <video id="video" autoplay muted></video>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

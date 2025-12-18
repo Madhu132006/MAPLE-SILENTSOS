@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SOS Alert Panel</title>
+</head>
+<body style="background:black;color:red;text-align:center;font-family:Arial">
+
+  <h1>🚨 EMERGENCY ALERT</h1>
+  <h2 id="msg">Waiting for SOS...</h2>
+
+  <audio id="alarm" src="alarm.mp3"></audio>
+
+  <script>
+    setInterval(() => {
+      fetch("http://172.20.132.232:3000/last-sos")
+        .then(res => res.json())
+        .then(data => {
+          if (data.alert) {
+            document.getElementById("msg").innerText = "🚨 SOS RECEIVED!";
+            document.getElementById("alarm").play();
+          }
+        });
+    }, 3000);
+  </script>
+
+</body>
+</html>
